@@ -47,7 +47,7 @@ The height of the cleared Hand mask in pixels.
 How the Average method does its thing.
 ## Export
 You can export either the 32bpp image, or in the UFO EU or TFTD palette. The export is a single file with the 8 rotations side-by-side.
-## [[UnitSprite Studio Integration]]
+## [[UnitSprite Studio Integration|Integration with UnitSprite Studio]]
 If you load up a supported unit in UnitSprite Studio, you can view the results directly there.
 # FloorOb
 ## Tranformation
