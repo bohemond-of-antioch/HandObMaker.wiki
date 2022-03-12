@@ -16,7 +16,7 @@ You can define 2 groups of rectangles that will override the default Thickness f
 ### A likely setup of a weapon
 ![LikelyWeaponSetup](https://user-images.githubusercontent.com/79767825/157994796-a2ac1c25-9960-408c-9cbe-819b7162a04f.png)
 # Additional texture
-You can use this to affect the pixels that will be drawin on the front or the rear of the item.
+You can use this to affect the pixels that will be drawn on the front or the rear of the item.
 
 The texture used should basically have the same number of columns as the front profile of the item.
 # An extreme example
