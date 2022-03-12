@@ -5,9 +5,9 @@
 1. Click HandObMaker in the Item section (nothing happens at this time)
 1. Start HandOb Maker
 1. Load up a BigOb
-1. Either click "Send" as needed or check the Send Automatically checkbox to send at every update
+1. Either click "Send" as needed or check the "Send Automatically" checkbox to send at every update
 1. Adjust the HandOb options as needed, changes can be seen in the UnitSprite Studio
 # Technical details
 The applications use the Clipboard for inter process communication.
 * Don't expect great performance
-* You clipboard is in danger of being cleared when using the integration. Beware!
+* Your clipboard is in danger of being cleared when using the integration. Beware!
