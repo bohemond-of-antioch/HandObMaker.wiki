@@ -19,7 +19,7 @@ You can define 2 groups of rectangles that will override the default Thickness f
 You can use this to affect the pixels that will be drawn on the front or the rear of the item.
 
 The texture used should basically have the same number of columns as the front profile of the item.
-## How to Generate the front/back texture
+## How to Generate the front/rear texture
 You can use the Generate button in the advanced options. It will generate an image based on current settings and put it into clipboard. You can then use an image editor to draw on the texture, save the file and import it back.
 ## Penetration
 This setting affects how 'deep' into the representation of the item should the texture be applied. A value of 2 or 3 can sometimes bring better results than just 1.
